@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo en La Vega</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-overlay">
+            <img src="img/logo_RD.png" alt="logo">
+            <h1> Turismo en La Vega</h1>
+            <p>Descubre la cultura, historia y belleza natural de La Vega, República Dominicana</p>
+            <a href="#registro" class="btn-hero">Registrar Visita</a>
+        </div>
+    </header>
+
+    <!-- DESCRIPCIÓN -->
+    <section id="descripcion" class="section-light">
+        <div class="container">
+            <h2>Sobre La Vega</h2>
+            <p>La Vega es una provincia ubicada en el centro de la República Dominicana, en la región del Cibao. Es conocida por su <strong>importancia cultural</strong>, con tradiciones arraigadas como el mundialmente famoso Carnaval Vegano. Ofrece atractivos naturales e históricos, desde cascadas y montañas hasta sitios arqueológicos coloniales.</p>
+            <br><h2>Historia de La Vega</h2>
+            <p>La Vega es una de las ciudades más antiguas de la República Dominicana. Su origen se remonta a finales del siglo XV, cuando fue fundada por los españoles tras la llegada de Cristóbal Colón a la isla. La primera ciudad, conocida como La Vega Vieja, fue un importante centro económico y cultural durante la época colonial.
+
+A lo largo de los años, La Vega ha tenido una gran <strong>importancia histórica</strong> en el desarrollo del país, destacándose por su producción agrícola, su crecimiento urbano y sus tradiciones culturales. Con el tiempo, la provincia se ha convertido en una de las más representativas de la región del Cibao, manteniendo vivas sus <strong>raíces históricas y culturales.</strong></p>
+        </div>
+    </section>
+
+    <!-- IMÁGENES REPRESENTATIVAS -->
+    <section id="imagenes" class="section-dark">
+        <div class="container">
+            <h2>Imágenes de La Vega</h2>
+            <div class="imagenes-grid">
+                <div class="imagen-card">
+                    <img src="img/jarabacoa.jpeg" alt="Jarabacoa" onerror="this.src='https://placehold.co/600x400/2d6a4f/white?text=Jarabacoa'">
+                    <p>Jarabacoa</p>
+                </div>
+                <div class="imagen-card">
+                    <img src="img/salto_de_jimenoa.jpg" alt="Salto de Jimenoa" onerror="this.src='https://placehold.co/600x400/1d4e89/white?text=Salto+de+Jimenoa'">
+                    <p> Salto de Jimenoa</p>
+                </div>
+                <div class="imagen-card">
+                    <img src="img/santo_cerro.jpg" alt="Santo Cerro" onerror="this.src='https://placehold.co/600x400/7b5e3a/white?text=Santo+Cerro'">
+                    <p> Santo Cerro</p>
+                </div>
+                <div class="imagen-card">
+                    <img src="img/carnaval_vegano.png" alt="Carnaval Vegano" onerror="this.src='https://placehold.co/600x400/8b1a1a/white?text=Carnaval+Vegano'">
+                    <p> Carnaval Vegano</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LUGARES TURÍSTICOS -->
+    <section id="lugares" class="section-light">
+        <div class="container">
+            <h2>Lugares Turísticos</h2>
+            <div class="lugares-grid">
+                <div class="lugar-card">
+                    <img src="img/jarabacoa2.jpg" alt="Jarabacoa" onerror="this.src='https://placehold.co/400x250/2d6a4f/white?text=Jarabacoa'">
+                    <div class="lugar-info">
+                        <h3> Jarabacoa</h3>
+                        <p>La Ciudad de la Eterna Primavera, con ríos, cascadas y aventura.</p>
+                    </div>
+                </div>
+                <div class="lugar-card">
+                    <img src="img/salto_de_jimenoa2.jpg" alt="Salto de Jimenoa" onerror="this.src='https://placehold.co/400x250/1d6b8a/white?text=Salto+Jimenoa'">
+                    <div class="lugar-info">
+                        <h3> Salto de Jimenoa</h3>
+                        <p>Cascada de más de 40 metros, accesible por puente colgante.</p>
+                    </div>
+                </div>
+                <div class="lugar-card">
+                    <img src="img/santo_cerro2.jpg" alt="Santo Cerro" onerror="this.src='https://placehold.co/400x250/7b5e3a/white?text=Santo+Cerro'">
+                    <div class="lugar-info">
+                        <h3> Santo Cerro</h3>
+                        <p>Sitio sagrado con vista panorámica al valle del Cibao.</p>
+                    </div>
+                </div>
+                <div class="lugar-card">
+                    <img src="img/carnaval_vegano2.jpg" alt="Carnaval Vegano">
+                    <div class="lugar-info">
+                        <h3> Carnaval Vegano</h3>
+                        <p>El carnaval más famoso de RD con los diablos cojuelos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO REGISTRO -->
+    <section id="registro" class="section-green">
+        <div class="container">
+            <h2>Registro de Turistas</h2>
+            <form id="turistaForm" class="form-card">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="id">ID del Turista *</label>
+                        <input type="text" id="id" placeholder="Ej: T001" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Nombre *</label>
+                        <input type="text" id="name" placeholder="Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Apellido *</label>
+                        <input type="text" id="lastName" placeholder="Apellido" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="country">País de Origen *</label>
+                        <input type="text" id="country" placeholder="Ej: México" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Edad *</label>
+                        <input type="number" id="age" placeholder="Ej: 28" min="1" max="120" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" placeholder="correo@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono *</label>
+                        <input type="tel" id="phone" placeholder="+1-809-555-0000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="place">Lugar a Visitar *</label>
+                        <select id="place" required>
+                            <option value="">-- Selecciona un lugar --</option>
+                            <option value="Jarabacoa">Jarabacoa</option>
+                            <option value="Salto de Jimenoa">Salto de Jimenoa</option>
+                            <option value="Santo Cerro">Santo Cerro</option>
+                            <option value="Carnaval Vegano">Carnaval Vegano</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn">➕ Registrar Turista</button>
+                    <button type="button" id="cancelBtn" style="display:none">✕ Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- TABLA DE TURISTAS -->
+    <section id="turistas" class="section-light">
+        <div class="container">
+            <h2> Turistas Registrados (<span id="count">0</span>)</h2>
+            <div id="emptyState" class="empty-state">No hay turistas registrados aún.</div>
+            <div class="table-scroll">
+                <table id="turistasTable" style="display:none">
+                    <thead>
+                        <tr>
+                            <th>ID</th><th>Nombre</th><th>Apellido</th><th>País</th>
+                            <th>Edad</th><th>Correo</th><th>Teléfono</th><th>Lugar</th><th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 <strong>VegaTurAbreu</strong> — Turismo en La Vega, República Dominicana 🇩🇴</p>
+        <p>Desarrollado con HTML, CSS &amp; TypeScript</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

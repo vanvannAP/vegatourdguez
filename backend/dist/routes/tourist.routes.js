@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const toutist_controller_1 = require("../controllers/toutist.controller");
+const router = (0, express_1.Router)();
+router.get("/", toutist_controller_1.getTourists);
+router.get("/:id", toutist_controller_1.getTouristById);
+router.post("/", toutist_controller_1.createTourist);
+router.put("/:id", toutist_controller_1.updateTourist);
+router.delete("/:id", toutist_controller_1.deleteTourist);
+exports.default = router;
